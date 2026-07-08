@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #0a0a0b;
+  color: #e5e5e7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background-color: #6366f1;
+  color: white;
+}

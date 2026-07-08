@@ -1,0 +1,83 @@
+# ---- common ----
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-workspace
+*.sublime-project
+.vs/
+*.suo
+*.ntvs_*
+
+# Env files
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+.env.test
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# Build output
+dist/
+build/
+*.tsbuildinfo
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
+
+# ---- Node ----
+# Dependencies
+
+# Logs
+logs
+
+# Env files
+
+# Coverage / build
+coverage/
+
+# Editor / OS
+.vscode/*
+!.vscode/extensions.json
+
+# ---- Nextjs ----
+# Next.js
+.next/
+out/
+next-env.d.ts
+
+# Vercel
+.vercel
+
+# Local env files
+.env*.local
+
+# Turbopack
+.turbo/
+
+# ---- zap auto-add ----
+.git
